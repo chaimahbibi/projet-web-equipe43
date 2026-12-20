@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sweet Cake | Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Sweet<span>Cake</span></a>
+    <nav aria-label="Navigation principale"><ul class="nav-list">
+      <li><a href="index.html">Accueil</a></li><li><a href="apropos.html">À propos</a></li>
+      <li><a href="services.html">Nos gâteaux</a></li><li><a href="galerie.html">Galerie</a></li><li><a class="active" href="contact.html">Contact</a></li>
+    </ul></nav>
+  </header>
+  <main>
+    <section class="page-heading"><p class="eyebrow">Restons en contact</p><h1>Contactez-nous</h1><p>Remplissez le formulaire pour nous envoyer votre demande.</p></section>
+    <section class="section contact-layout">
+      <div class="contact-info"><h2>Parlons gourmandise !</h2><p>Vous avez une question ou une idée de gâteau ? Complétez le formulaire.</p><p><strong>E-mail :</strong> <a href="mailto:contact@sweetcake.example">contact@sweetcake.example</a></p><p><strong>Téléphone :</strong> <a href="tel:70123456">70 123 456</a></p><p class="small-note">Coordonnées fictives utilisées pour le projet étudiant.</p></div>
+      <form id="formContact" novalidate>
+        <div class="form-grid">
+          <div class="form-field"><label for="nom">Nom</label><input id="nom" name="nom" type="text" placeholder="Votre nom" required><span class="error" id="erreurNom"></span></div>
+          <div class="form-field"><label for="prenom">Prénom</label><input id="prenom" name="prenom" type="text" placeholder="Votre prénom" required><span class="error" id="erreurPrenom"></span></div>
+          <div class="form-field"><label for="email">E-mail</label><input id="email" name="email" type="email" placeholder="exemple@site.com" required><span class="error" id="erreurEmail"></span></div>
+          <div class="form-field"><label for="telephone">Téléphone</label><input id="telephone" name="telephone" type="tel" placeholder="8 chiffres" required><span class="error" id="erreurTelephone"></span></div>
+          <div class="form-field"><label for="dateNaissance">Date de naissance</label><input id="dateNaissance" name="dateNaissance" type="date" required><span class="error" id="erreurDate"></span></div>
+          <div class="form-field"><label for="nombre">Nombre de personnes (facultatif)</label><input id="nombre" name="nombre" type="number" min="1" placeholder="Ex. 4"></div>
+          <fieldset class="form-field full-width"><legend>Genre</legend><label class="inline-option"><input type="radio" name="genre" value="Femme"> Femme</label><label class="inline-option"><input type="radio" name="genre" value="Homme"> Homme</label><span class="error" id="erreurGenre"></span></fieldset>
+          <fieldset class="form-field full-width"><legend>Centres d’intérêt</legend><label class="inline-option"><input type="checkbox" name="interets" value="Gâteaux"> Gâteaux</label><label class="inline-option"><input type="checkbox" name="interets" value="Cupcakes"> Cupcakes</label><label class="inline-option"><input type="checkbox" name="interets" value="Événements"> Événements</label><span class="error" id="erreurInterets"></span></fieldset>
+          <div class="form-field full-width"><label for="sujet">Sujet</label><select id="sujet" name="sujet"><option value="Information">Demande d'information</option><option value="Commande">Commande spéciale</option><option value="Autre">Autre</option></select></div>
+          <div class="form-field full-width"><label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Votre message (10 à 300 caractères)" required></textarea><span class="error" id="erreurMessage"></span></div>
+        </div>
+        <button class="button" type="submit">Envoyer le formulaire</button>
+        <p id="messageSucces" class="success-message" role="status"></p>
+      </form>
+    </section>
+    <section class="section"><h2>Demandes envoyées</h2><p class="small-note">Les données restent dans cette page et ne sont pas envoyées à un serveur.</p><div class="table-wrap"><table id="tableResultats"><thead><tr><th>Nom</th><th>Prénom</th><th>E-mail</th><th>Téléphone</th><th>Date</th><th>Genre</th><th>Intérêts</th><th>Message</th><th>Action</th></tr></thead><tbody></tbody></table></div></section>
+  </main>
+  <footer class="site-footer"><p>© 2026 Sweet Cake — Groupe 43</p><p><a href="mailto:contact@sweetcake.example">contact@sweetcake.example</a> · <a href="tel:70123456">70 123 456</a></p><p><a href="https://www.instagram.com" target="_blank" rel="noopener"><i>📷</i> Instagram</a></p></footer>
+</body>
+</html>
